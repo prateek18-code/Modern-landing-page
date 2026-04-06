@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar{
+    height: 17%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#nav{
+    height: 100%;
+    width: 35%;
+    border: rgb(5, 4, 4);
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#img{
+    height: 27px;
+    width: 27px;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+#btn{
+    color: rgb(0, 0, 0);
+    background-color: rgb(246, 254, 0);
+    height: 34%;
+    width: 10%;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    font-weight: 500;
+}
+h6{
+    opacity: 0.8;
+    
+}
+#color{
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+#imgh6{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    height: 5%;
+    width: 25%;
+    justify-content: center;
+    gap: 7px;
+    
+    border: 1px solid rgb(36, 36, 36);
+    position: absolute;
+    top: 25%;
+    left: 37%;
+    border-radius: 20px;
+    background-color: rgb(251, 246, 246);
+    font-size: large;
+    
+}
+#texts{
+    /* position: absolute;
+    left: 30%;
+    top: 30%; */
+    font-size: 22px;
+    padding-top: 8%;
+    text-align: center;
+    
+}
+h1{
+    font-weight: 500;
+}
+p{
+    opacity: 0.5;
+    font-size: medium;
+}
+#btn1{
+    color: rgb(0, 0, 0);
+    background-color: rgb(246, 254, 0);
+    height: 39px;
+    width: 10%;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    font-weight: 500;
+}
+#btn2{
+    color: rgb(0, 0, 0);
+    background-color: rgb(251, 246, 246);
+    height: 39px;
+    width: 10%;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    font-weight: 500;
+    border: 1px solid rgb(36, 36, 36);
+}
+.btns{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 8px;
+}
+.star{
+    height: 35px;
+    width: 50px;
+}
+.upwk{
+    height: 20px;
+    width: 50px;
+}
+#upw{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img1{
+    height: 150px;
+    width: 250px;
+    background-image: url(pricing\(1\).png);
+    background-size: cover;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    position: absolute;
+    top: 90%;
+    left: 8%;
+    rotate: -10deg;
+    transition: transform 0.4s ease-in-out;
+
+    
+}
+.img2{
+    height: 150px;
+    width: 250px;
+    background-image: url(./img2.jpg);
+    background-size: cover;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    position: absolute;
+    top: 135%;
+    left: 8%;
+    rotate: 10deg;
+    transition: transform 0.4s ease-in-out;
+    
+}
+.img3{
+    height: 150px;
+    width: 250px;
+    background-image: url(./img3.jpg);
+    background-size: cover;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    position: absolute;
+    top: 90%;
+    left: 75%;
+    rotate: 10deg;
+    transition: transform 0.4s ease-in-out;
+}
+.img4{
+    height: 150px;
+    width: 250px;
+    background-image: url(./img4.jpg);
+    background-size: cover;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    position: absolute;
+    left: 75%;
+    top: 135%;
+    rotate: -10deg;
+    transition: transform 0.4s ease-in-out;
+}
+.img5{
+    height: 190px;
+    width: 300px;
+    background-image: url(./img5\(1\).jpg);
+    background-size: cover;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    position: absolute;
+    left: 40%;
+    top: 110%;
+    rotate: 7deg;
+    transition: transform 0.4s ease-in-out;
+}
+@font-face {
+    font-family: new;
+    src: url(./GreatVibes-Regular.ttf);
+}
+span{
+    font-family: new;
+}
+.img1:hover{
+    rotate: 0deg;
+    transform: scale(1.5);
+    box-shadow: 2px 8px 20px rgba(0,0,0,0.5);
+}
+.img2:hover{
+    rotate: 0deg;
+    transform: scale(1.5);
+    box-shadow: 2px 8px 20px rgba(0,0,0,0.5);
+}
+.img3:hover{
+    rotate: 0deg;
+    transform: scale(1.5);
+    box-shadow: 2px 8px 20px rgba(0,0,0,0.5);
+}
+.img4:hover{
+    rotate: 0deg;
+    transform: scale(1.5);
+    box-shadow: 2px 8px 20px rgba(0,0,0,0.5);
+}
+.img5:hover{
+    rotate: 0deg;
+    transform: scale(1.5);
+    box-shadow: 2px 8px 20px rgba(0,0,0,0.5);
+}
+#div{
+    padding-bottom: 50px solid black;  
+    overflow-x: hidden;
+    overflow: hidden;
+    position: fixed;
+}
+.line{
+    width: 80%;
+    height: 3px;
+    background-color: black;
+    margin: 550px auto;
+}
